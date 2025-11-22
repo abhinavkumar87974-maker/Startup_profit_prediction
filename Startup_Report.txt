@@ -1,0 +1,38 @@
+
+Startup Profit Prediction - Short Report
+
+Project Overview:
+This project aims to predict the profit of startups based on spending on
+R&D, Administration, Marketing, and the company’s location (State). 
+The dataset contains 50 observations of startups across different states.
+
+Model Used:
+- Linear Regression
+
+Dataset Details:
+- Total rows: 50
+- Features: R&D Spend, Marketing Spend, Administration, State
+- Target: Profit
+- Train/Test split: 40/10
+
+Model Performance:
+- RMSE: 9055.96
+- R² Score: 0.8987
+
+Key Insights:
+- Most influential feature: R&D Spend (Coefficient: 38102.27)
+- R&D Spend has a strong positive correlation with Profit.
+- State has very little influence on profit.
+- The model fits the data well with high R².
+
+Approach:
+1. Cleaned dataset and performed EDA.
+2. Applied one-hot encoding for categorical feature (State).
+3. Scaled numerical features.
+4. Trained Linear Regression model.
+5. Evaluated using RMSE, R², and visualized Actual vs Predicted values.
+
+Conclusion:
+The model predicts startup profit with high accuracy. R&D investment 
+plays the most important role in increasing profit.
+
